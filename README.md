@@ -103,6 +103,17 @@ I like problems where the maths and the engineering both matter. I model the pro
 
 </details>
 
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=boujoudev&show_icons=true&hide_rank=true&count_private=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&hide_border=true&border_radius=10" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=boujoudev&layout=compact&langs_count=8&hide=html,css,shaderlab,hlsl,wolfram%20language&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&hide_border=true&border_radius=10" alt="Top languages" height="170">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=boujoudev&background=0d1117&ring=58a6ff&fire=f0883e&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&stroke=30363d&hide_border=true&border_radius=10" alt="GitHub streak">
+</p>
+
 ## How I work
 
 ```text
@@ -113,6 +124,14 @@ I like problems where the maths and the engineering both matter. I model the pro
 ```
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boujoudev/boujoudev/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/boujoudev/boujoudev/output/github-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/boujoudev/boujoudev/output/github-snake-dark.svg">
+  </picture>
+</p>
 
 <p align="center">
   <sub>Interested in computer vision, graphics or robust AI? Reach out by <a href="mailto:boujoud31@gmail.com">email</a>.</sub>
