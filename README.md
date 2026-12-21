@@ -41,10 +41,10 @@ I work where **computer vision, computer graphics and game theory** meet: I trai
 
 ## 🛠️ Tech stack
 
-**Languages:** Python · C++ · C · Java · JavaScript · C# · GLSL
-**AI & vision:** PyTorch · torchvision · NumPy · SciPy · Matplotlib · Gradio
-**Graphics & games:** OpenGL · GLFW · Dear ImGui · Unity
-**Tools:** Git · CMake · vcpkg · SQLite · Google Colab
+- **Languages:** Python · C++ · C · Java · JavaScript · C# · GLSL
+- **AI & vision:** PyTorch · torchvision · NumPy · SciPy · Matplotlib · Gradio
+- **Graphics & games:** OpenGL · GLFW · Dear ImGui · Unity
+- **Tools:** Git · CMake · vcpkg · SQLite · Google Colab
 
 ---
 
